@@ -1,0 +1,30 @@
+package examen2014;
+
+public class Personne {
+
+	 private int age;
+	 private int taille;
+	 private String nom;
+	 
+	 public Personne(int age, int taille, String nom) {
+		 this.age=age;
+		 this.taille=taille;
+		 this .nom=nom;
+	 }
+	 
+	 public int getage() {
+		 return age;
+	 }
+	 
+	 public int gettaille() {
+		 return taille;
+	 }
+	 
+	 public String getnom() {
+		 return nom;
+	 }
+	
+	
+	
+	
+}
